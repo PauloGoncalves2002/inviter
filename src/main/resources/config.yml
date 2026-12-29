@@ -1,0 +1,12 @@
+# Language of the messages: en or pt.
+# To change a message, edit plugins/Inviter/lang/<language>.yml.
+# You can also add your own file there and put its name here.
+language: en
+
+# Which names can be invited (regular expression).
+# If you use Floodgate for Bedrock players, allow its prefix, for example: '\.?[A-Za-z0-9_]{1,16}'
+name-pattern: '[A-Za-z0-9_]{3,16}'
+
+# How dates are shown, and in which time zone ("system" uses the server's own).
+date-format: 'yyyy-MM-dd HH:mm'
+time-zone: system

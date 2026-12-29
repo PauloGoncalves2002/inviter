@@ -1,0 +1,34 @@
+name: Inviter
+version: '${project.version}'
+main: io.github.paulogoncalves2002.inviter.InviterPlugin
+api-version: '1.21'
+author: PauloGoncalves2002
+description: Lets players invite others to the whitelist and records who invited whom.
+website: https://github.com/PauloGoncalves2002/inviter
+
+commands:
+  invite:
+    description: Invite a player to the server, or look at past invites.
+    usage: /<command> <player> | check <player> | tree [player] | reload
+  invitecheck:
+    description: See who invited a player, and when.
+    usage: /<command> <player>
+
+permissions:
+  inviter.invite:
+    description: Invite players (adds them to the whitelist).
+    default: op
+  inviter.check:
+    description: See who invited a player.
+    default: true
+  inviter.tree:
+    description: See the invite tree.
+    default: true
+  inviter.reload:
+    description: Reload the configuration.
+    default: op
+  inviteplugin.invite:
+    description: Old name of inviter.invite, still accepted.
+    default: false
+    children:
+      inviter.invite: true
